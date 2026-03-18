@@ -1,0 +1,36 @@
+{
+    "required_documents": [
+        "Hardship Letter",
+        "Pay Stub / Income Proof",
+        "Mortgage Statement",
+        "Government ID"
+    ],
+    "completeness_penalties": {
+        "Hardship Letter": -30,
+        "Pay Stub / Income Proof": -25,
+        "Mortgage Statement": -20,
+        "Government ID": -15
+    },
+    "priority_weights": {
+        "base_score": 20,
+        "severe_hardship_boost": 20,
+        "high_delinquency_boost": 20,
+        "missing_multiple_docs_boost": 20,
+        "low_confidence_boost": 10,
+        "complete_packet_reduction": -10
+    },
+    "thresholds": {
+        "high_delinquency_amount": 5000,
+        "low_confidence_threshold": 0.7
+    },
+    "severe_hardship_keywords": [
+        "job loss",
+        "medical",
+        "disaster",
+        "divorce"
+    ],
+    "sla_days": {
+        "healthy_max": 2,
+        "watch_max": 5
+    }
+}
