@@ -1,4 +1,4 @@
-# ModiFlow AI — Loan Modification Intake Copilot
+# CaseCompass — Loan Modification Intake Copilot
 
 An AI-powered web application for mortgage servicing and loss mitigation teams, designed to drastically reduce the time it takes to review borrower hardship packets.
 
@@ -6,7 +6,7 @@ An AI-powered web application for mortgage servicing and loss mitigation teams, 
 Loan modification intake is manual, repetitive, and error-prone. Analysts receive messy packets of documents and must manually figure out what documents were received, what is missing, and whether the case is urgent.
 
 ## Solution Overview
-ModiFlow AI is an intake copilot that automatically:
+CaseCompass AI is an intake copilot that automatically:
 1. Ingests PDFs and Images.
 2. Classifies document types (Hardship Letter, IDs, Bank Statements).
 3. Extracts key criteria (Hardship Reason, Delinquency Amount).
